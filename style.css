@@ -1,0 +1,13 @@
+body {
+  background: black;
+  color: lime;
+  font-family: monospace;
+}
+
+#chat {
+  border: 2px solid lime;
+  height: 200px;
+  margin-bottom: 10px;
+  padding: 5px;
+  overflow-y: auto;
+}
